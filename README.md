@@ -83,3 +83,13 @@ node nodejs/tiktok_client_examples.mjs
 ## License
 
 MIT © [TikTokAPI.io](https://tiktokapi.io)
+
+
+## Engineering Guides & Free Developer Tools
+
+- [Free TikTok Username Checker & Handle Availability Tool](https://tiktokapi.io/tools/tiktok-username-checker)
+- [Free TikTok Video Downloader (1080p No-Watermark)](https://tiktokapi.io/tools/tiktok-video-downloader)
+- [TikTok Research API Commercial Alternative Guide](https://tiktokapi.io/guides/tiktok-research-api)
+- [TikTok Display API Without OAuth Guide](https://tiktokapi.io/guides/tiktok-display-api)
+- [Python TikTok API Tutorial (requests & asyncio)](https://tiktokapi.io/guides/python-tiktok-api)
+- [TikTok Scraper API Architecture (16 Endpoints at $0.20/1K)](https://tiktokapi.io/guides/tiktok-scraper-api)
